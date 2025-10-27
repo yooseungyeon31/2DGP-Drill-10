@@ -11,12 +11,12 @@ class Grass:
     def update(self):
         pass
 
-class Grass1:
+class Grass2:
     def __init__(self):
-        self.image = load_image('.png')
+        self.image = load_image('grass.png')
 
     def draw(self):
-        self.image.draw(600, 30)
+        self.image.draw(400, 80)
 
     def update(self):
         pass
