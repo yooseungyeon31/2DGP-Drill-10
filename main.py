@@ -24,17 +24,21 @@ def reset_world():
 
     global boy
 
-    grass = Grass()
-    game_world.add_object(grass,0) # 게임월드에 잔디 객체 추가
+    grass = Grass2()
+    game_world.add_object(grass, 1)
 
     boy = Boy()
     game_world.add_object(boy,1) # 게임월드에 소년 객체 추가
 
 
+    grass = Grass()
+    game_world.add_object(grass,1) # 게임월드에 잔디 객체 추가
 
 
-    grass = Grass2()
-    game_world.add_object(grass, 1)
+
+
+
+
 
 
 # 게임월드에 잔디
