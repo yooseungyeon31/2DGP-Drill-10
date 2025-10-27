@@ -23,7 +23,7 @@ def handle_events():
 def reset_world():
 
     global boy
-
+#잔디2 객체 먼저 추가
     grass = Grass2()
     game_world.add_object(grass, 1)
 
