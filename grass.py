@@ -10,3 +10,13 @@ class Grass:
 
     def update(self):
         pass
+
+class Grass1:
+    def __init__(self):
+        self.image = load_image('.png')
+
+    def draw(self):
+        self.image.draw(600, 30)
+
+    def update(self):
+        pass
